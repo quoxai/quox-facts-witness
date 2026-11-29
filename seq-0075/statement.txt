@@ -1,0 +1,1 @@
+ward:quox.ai/facts seq=75 chain_hash=858c88e9a04e98c9aa83708a9b95b7e3dfee59bdce0f82f7c25f54e83c3ab197 facts_sha256=0ab5183c32fb4c1f03a0409012bc8d46937f2e1119af2aebbc178c0c7c046932
