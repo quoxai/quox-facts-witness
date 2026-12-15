@@ -1,0 +1,1 @@
+ward:quox.ai/ops-canary-prod day=99 seq=100 chain_hash=8c50c0e87e0e8b18ac890a7c3e2f585ee894f54479e8ec743d04ed91a3c270eb checkpoint_sha256=86069767aaaed55622aa5a56eff8557acce76c6afa7d247d277f6a6cbdf0c59e
