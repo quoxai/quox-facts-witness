@@ -1,0 +1,30 @@
+{
+  "receipt_version": 1,
+  "subject": "ops-canary day 104 (2026-12-16)",
+  "checkpoint_sha256": "efed360c7071ff5f65b44e44617207132ee2d453672ef890f11a9f2e0bda0135",
+  "ward_entry": {
+    "ward_version": "0.2",
+    "ward_entry_id": "646b818c-3628-4381-b774-defe32e298f5",
+    "chain_id": "ward:quox.ai/ops-canary",
+    "seq": 107,
+    "witnessed_at": "2026-12-16T05:30:04.747Z",
+    "source_kind": "EXTERNAL",
+    "source_id": "ward:quox.ai/ops-canary#day-104#sha256:efed360c7071ff5f65b44e44617207132ee2d453672ef890f11a9f2e0bda0135",
+    "payload_hash": "efed360c7071ff5f65b44e44617207132ee2d453672ef890f11a9f2e0bda0135",
+    "prev_chain_hash": "fcafb4796719f404d3623ca64b3b02717f55140ea4b873a0dbef60073a329262",
+    "chain_hash": "aa03626d1093b108e24efae8878f74f41c55904bebaf51d88862e348aa6c883b",
+    "issuer_id": "quox.ai#dev-signer"
+  },
+  "ward_tip": {
+    "tip_id": "156e7f1a-a8b6-4e09-86e7-af2bfda51c64",
+    "chain_id": "ward:quox.ai/ops-canary",
+    "tip_seq": 107,
+    "tip_chain_hash": "aa03626d1093b108e24efae8878f74f41c55904bebaf51d88862e348aa6c883b",
+    "entry_count": 107,
+    "created_at": "2026-12-16T05:30:04.781Z",
+    "sig": "eRN4dpVYyePWV/XBpolLobaW9hJdesCjm5Ry+Y/ZUfEZHarEOlCROGPbHqXPdRed5t1DqSpa15+n4do0aQLUAw==",
+    "key_id": "f31d515099361405"
+  },
+  "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA8x1RUJk2FAWNg9g29Hy9w4n4I0fugmUoZEbguQpf9Xs=\n-----END PUBLIC KEY-----\n",
+  "note": "Same Ed25519 key as the quox.ai/facts chain: publicly pinned in every facts.receipt.json and in this repo since seq 1, before this canary began."
+}
