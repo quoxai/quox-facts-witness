@@ -1547,6 +1547,19 @@
       "prev_chain_hash": "15301b530fcc8bc25a16a231c1be08afe933771151f822a04818071ed398494f",
       "chain_hash": "95115d3acb770d76aa20494d8630bcb746cca59df92b0663749d1c8bc091a00f",
       "issuer_id": "quox.ai#dev-signer"
+    },
+    {
+      "ward_version": "0.2",
+      "ward_entry_id": "4f221a2e-a78d-4716-b367-06f862745454",
+      "chain_id": "ward:quox.ai/ops-canary",
+      "seq": 120,
+      "witnessed_at": "2026-12-29T05:30:07.981Z",
+      "source_kind": "EXTERNAL",
+      "source_id": "ward:quox.ai/ops-canary#day-117#sha256:e9228894cd622afef7a82781c1c76ca70b45e4d8c68e2277adf89788c7a1babd",
+      "payload_hash": "e9228894cd622afef7a82781c1c76ca70b45e4d8c68e2277adf89788c7a1babd",
+      "prev_chain_hash": "95115d3acb770d76aa20494d8630bcb746cca59df92b0663749d1c8bc091a00f",
+      "chain_hash": "6dfc6f7aa6b705edcb6d330ddb1ce027819b17d458a4816b95fc8c6c2fcdd58b",
+      "issuer_id": "quox.ai#dev-signer"
     }
   ],
   "tips": [
@@ -2738,6 +2751,16 @@
       "entry_count": 119,
       "created_at": "2026-12-28T05:30:15.091Z",
       "sig": "5mlg6KnPsem4rSP8NeALqIItb6ki+AhtlDle39xCDc//mkMjA8Llmbm+jCRWEin52Rh15WaUgTu/1HsofEb5Bw==",
+      "key_id": "f31d515099361405"
+    },
+    {
+      "tip_id": "b6f4ff97-e575-494c-bcbe-926feb394bef",
+      "chain_id": "ward:quox.ai/ops-canary",
+      "tip_seq": 120,
+      "tip_chain_hash": "6dfc6f7aa6b705edcb6d330ddb1ce027819b17d458a4816b95fc8c6c2fcdd58b",
+      "entry_count": 120,
+      "created_at": "2026-12-29T05:30:08.011Z",
+      "sig": "aif6xjZ/xhaa7yTdBXPoacTEAEnHxMn90cYsjyxdDsq24sq4tEh2Y3jl2GhBjgv0I//DKvShsViwgr0Ur7n+BQ==",
       "key_id": "f31d515099361405"
     }
   ]
