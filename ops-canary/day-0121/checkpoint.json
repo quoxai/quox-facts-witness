@@ -1,0 +1,227 @@
+{
+  "canary_version": 1,
+  "chain_id": "ward:quox.ai/ops-canary",
+  "day": 121,
+  "date": "2027-01-02",
+  "day_zero": "2026-09-03",
+  "instance": "Quox development instance dev-1 (production canary pending owner sign-off, stated per the honesty rule rather than hidden)",
+  "started_reason": "Benchmark round-5 (2026-09-03) unanimous verdict-mover: pre-committed longitudinal operational evidence, failures included. Report: quox-strategy benchmark-round5-2026-09-03 (summarised in this repo README).",
+  "collector": {
+    "http": 200,
+    "healthy": true
+  },
+  "containers": [
+    {
+      "name": "quox-quoxseo",
+      "status": "Up 40 minutes (healthy)",
+      "started_at": "2027-01-02T04:49:42.130146004Z",
+      "restart_count": 0,
+      "restarted_last_24h": true
+    },
+    {
+      "name": "quox-auth",
+      "status": "Up 7 hours (healthy)",
+      "started_at": "2027-01-01T22:22:44.657506646Z",
+      "restart_count": 0,
+      "restarted_last_24h": true
+    },
+    {
+      "name": "quox-collector",
+      "status": "Up 8 hours (healthy)",
+      "started_at": "2027-01-01T21:03:55.31195091Z",
+      "restart_count": 0,
+      "restarted_last_24h": true
+    },
+    {
+      "name": "quox-dashboard",
+      "status": "Up 21 hours (healthy)",
+      "started_at": "2027-01-01T08:22:15.501592212Z",
+      "restart_count": 0,
+      "restarted_last_24h": true
+    },
+    {
+      "name": "quox-quoxflow",
+      "status": "Up 38 hours (healthy)",
+      "started_at": "2026-12-31T15:11:26.252765282Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-memory",
+      "status": "Up 2 days (healthy)",
+      "started_at": "2026-12-30T19:09:15.531915086Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-quoxsignal",
+      "status": "Up 3 days (healthy)",
+      "started_at": "2026-12-29T23:38:23.108738048Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-tasks",
+      "status": "Up 3 days (healthy)",
+      "started_at": "2026-12-29T20:13:36.201357812Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-repobrain",
+      "status": "Up 3 days (healthy)",
+      "started_at": "2026-12-29T18:43:56.620151927Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-qlarity",
+      "status": "Up 3 days (healthy)",
+      "started_at": "2026-12-29T18:29:43.447419899Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-powers-host",
+      "status": "Up 3 days (healthy)",
+      "started_at": "2026-12-29T12:50:53.160439176Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-appservice",
+      "status": "Up 4 days (healthy)",
+      "started_at": "2026-12-28T16:29:14.965334844Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-brain",
+      "status": "Up 4 days (healthy)",
+      "started_at": "2026-12-28T12:29:04.714583606Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-quoxplan",
+      "status": "Up 4 days (healthy)",
+      "started_at": "2026-12-28T12:21:16.165816358Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-voice-livekit",
+      "status": "Up 5 days",
+      "started_at": "2026-12-27T16:48:40.049921561Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-screencap",
+      "status": "Up 6 days (healthy)",
+      "started_at": "2026-12-26T16:33:04.301465847Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-orchestrator",
+      "status": "Up 7 days (healthy)",
+      "started_at": "2026-12-25T20:57:04.987480479Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-files",
+      "status": "Up 7 days (healthy)",
+      "started_at": "2026-12-25T12:00:54.070626381Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-webterm",
+      "status": "Up 3 weeks (healthy)",
+      "started_at": "2026-12-07T19:34:49.114967595Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-synapse",
+      "status": "Up 3 weeks (healthy)",
+      "started_at": "2026-12-06T04:01:56.850873422Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-proof-kuma2",
+      "status": "Up 6 weeks (healthy)",
+      "started_at": "2026-11-18T21:59:31.402542312Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-proof-kuma",
+      "status": "Up 6 weeks (healthy)",
+      "started_at": "2026-11-18T21:59:31.351088303Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-evidence-demo",
+      "status": "Exited (255) 8 weeks ago",
+      "started_at": "2026-10-07T13:20:48.163908074Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-voice-tls",
+      "status": "Up 6 weeks",
+      "started_at": "2026-11-18T21:59:31.121948647Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-qdrant",
+      "status": "Up 6 weeks (healthy)",
+      "started_at": "2026-11-18T21:59:31.143836667Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-slack-bridge",
+      "status": "Up 6 weeks",
+      "started_at": "2026-11-18T21:59:30.963859408Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-telegram-bridge",
+      "status": "Up 6 weeks",
+      "started_at": "2026-11-18T21:59:31.084634295Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-postgres",
+      "status": "Up 6 weeks (healthy)",
+      "started_at": "2026-11-18T21:59:30.959471377Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-postgres",
+      "status": "Up 6 weeks (healthy)",
+      "started_at": "2026-11-18T21:59:30.991628896Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    }
+  ],
+  "volt_stats_demo_org": {
+    "unavailable": true,
+    "reason": "volt-stats: Command failed: curl -sf -m 20 http://localhost:9848/volt/stats -H X-Service-Key: 743d802611bb81ba71c5d7f7f70304809211967a92a66dcfa25f08096ea8d955 -H X-Org-Id: 01M1JH55Q8QFSYPYE0N165BXTG"
+  },
+  "facts_chain_head": {
+    "seq": 168,
+    "chain_hash": "bbbbe8403a90db696be8e6e3421a6ea08a6582a4dea4652eadfea870a7a39f47"
+  },
+  "incidents": "none recorded for this date (manual incident notes land in ops-canary/incidents/<date>.md; automated restart detection above is independent of this field)"
+}
