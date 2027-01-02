@@ -1,0 +1,135 @@
+{
+  "canary_version": 1,
+  "chain_id": "ward:quox.ai/ops-canary-prod",
+  "day": 121,
+  "date": "2027-01-02",
+  "day_zero": "2026-09-03",
+  "instance": "Quox production instance prod-1 (the QuoxCORE deployment running Quox Ltd’s own production operations)",
+  "phase": "PROD-CORE P1: observation only; governed self-workload arrives in later phases and each addition will be visible in this history",
+  "reachable": true,
+  "collector": {
+    "healthy": false,
+    "version": "4.2.0",
+    "uptime_seconds": 299191
+  },
+  "containers": [
+    {
+      "name": "quox-dashboard",
+      "status": "Up 2 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-30T22:50:19.218967379Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-collector",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.830499439Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-appservice",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.82029487Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-tasks",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.823141241Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-memory",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.827065641Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-auth",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.821863167Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-quoxflow",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.836495282Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-qdrant",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.836521247Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-synapse",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.8392144Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-matrix-postgres",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.83956267Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-postgres",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.836145368Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-orchestrator",
+      "status": "Up 3 days (unhealthy)",
+      "health": "unhealthy",
+      "started_at": "2026-12-29T18:29:11.824513308Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    },
+    {
+      "name": "quox-files",
+      "status": "Up 3 days (healthy)",
+      "health": "healthy",
+      "started_at": "2026-12-29T18:29:11.824248277Z",
+      "restart_count": 0,
+      "restarted_last_24h": false
+    }
+  ],
+  "orgs": {
+    "count": 0
+  },
+  "backup_freshness": {
+    "newest_backup_age_hours": 2908,
+    "recurring_schedule": false,
+    "note": "one-off pre-deploy snapshots only; recurring schedule is PROD-CORE P3"
+  },
+  "host": {
+    "disk_used": "77%",
+    "load_avg": "0.09 0.09 0.02",
+    "uptime_days": 3
+  },
+  "incidents": "none recorded for this date (manual notes land in ops-canary-prod/incidents/<date>.md)"
+}
